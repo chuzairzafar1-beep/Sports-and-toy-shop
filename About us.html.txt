@@ -1,0 +1,31 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Chaudhry Sports & Toy's</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About Chaudhry Sports & Toy's</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="category.html">Category</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <section>
+    <p>
+      Welcome to Chaudhry Sports & Toy's! We offer a wide range of sports gear and children’s toys,
+      perfect for fun, fitness, and play. We are located in Islamabad and dedicated to quality and customer satisfaction.
+    </p>
+  </section>
+
+  <footer>
+    <p>📍 Islamabad, Punjab, Pakistan</p>
+  </footer>
+</body>
+</html>

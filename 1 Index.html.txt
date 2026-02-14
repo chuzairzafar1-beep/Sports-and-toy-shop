@@ -1,0 +1,41 @@
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaudhry Sports & Toy's</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chaudhry Sports & Toy's</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="category.html">Category</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Your Favorite Sports & Toys Store!</h2>
+    <p>Best toys and sports goods in Islamabad.</p>
+  </section>
+
+  <section class="featured">
+    <h3>Featured Products</h3>
+    <ul>
+      <li>Football</li>
+      <li>Kids Action Figures</li>
+      <li>Board Games</li>
+      <li>Remote Cars</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>📍 Islamabad, Pakistan</p>
+    <p>Contact: +92 300 0000000</p>
+  </footer>
+</body>
+</html>

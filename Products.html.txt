@@ -1,0 +1,41 @@
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Chaudhry Sports & Toy's</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>All Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="category.html">Category</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Sports Goods</h2>
+    <ul>
+      <li>Cricket Bat</li>
+      <li>Football</li>
+      <li>Tennis Racket</li>
+    </ul>
+
+    <h2>Toys</h2>
+    <ul>
+      <li>Remote Control Car</li>
+      <li>Soft Toys</li>
+      <li>Educational Games</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Chaudhry Sports & Toy's — Islamabad</p>
+  </footer>
+</body>
+</html>
